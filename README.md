@@ -2,6 +2,7 @@
 
 Software Engineer for more than ~15 years. Most recently I built a multi-tenant agent runtime: one container per agent, with model routing, sub-agents, memory, evals and durable state.
  
+- **[akash](https://akash.network/)**: recently joined Overclock labs to help build Akash network!👯‍♀️
 - **[convos](https://x.com/convosmessenger/status/2074902095132766670)**: multi-tenant runtime, infra, harness, evals, observability.
 - **[xmtp agent sdk](https://github.com/xmtp/libxmtp/tree/main/sdks/agent)**: created the sdk for devs and [cool examples](https://github.com/xmtplabs/xmtp-agent-examples)
 - **[qa-tools](https://github.com/xmtp/xmtp-qa-tools)**: protocol reliability and e2e testing
